@@ -1,0 +1,30 @@
+# Cocos2d-x 引擎源码（太大，不上传）
+cocos2d-x-3.17/
+
+# 编译产物
+CocosGames/QuickStart/build/
+
+# 引擎软链接
+CocosGames/QuickStart/cocos2d/
+
+# VS 生成文件
+*.suo
+*.user
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+.vs/
+
+# 临时文件
+*.tmp
+*.log
+*.ilk
+*.exp
+*.pdb
+
+# macOS
+.DS_Store
+
+# res.zip 是中间产物，只保留源资源
+res.zip
